@@ -1,0 +1,891 @@
+
+/*字體*/
+.chiron-sung-hk-uniquifier {
+  font-family: "Chiron Sung HK", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.dancing-script-uniquifier {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.mrs-saint-delafield-regular {
+  font-family: "Mrs Saint Delafield", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    
+    margin: 0;
+    
+    background-size: cover;
+    background-color: #fffaef;
+    background-image: url(img/bg-2.jpg) ;
+    background-blend-mode: multiply;     /* 混合模式：例如正片疊底 */
+    background-size: cover;       /* 等比例鋪滿，必要時裁切 */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* 固定在視窗 */
+
+
+}
+
+main {
+    margin: 0;    
+}
+
+.subpage{
+    padding: 50px 5vw 50px 5vw;
+    align-items: center;
+}
+
+/*字體更改*/
+h1,h2,h3,h4,b{
+    border: none;
+    margin: 0;
+    font-family: "Mrs Saint Delafield", cursive;
+    padding: 0;
+    color: #33415f;
+}
+p {
+    font-family:Arial ;
+    margin: 10px 30px 10px 30px;
+    letter-spacing: 0.5px;
+    line-height: 25px;
+    font-size: 14px;
+    color: #29292b; 
+}
+
+li {
+    letter-spacing: 0.5px;
+    line-height: 25px;
+    font-size: 15px;
+}
+
+i,.i {
+    font-size: 13px;
+    color: #6d6d73;
+    display: flex;
+    justify-content: space-between;
+}
+
+button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"] {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: transparent;
+  border: none;
+}
+
+
+/*導覽列*/
+.layout {
+    display: flex;
+    flex-direction: row-reverse;
+    min-height: 100vh;
+}
+
+/* 漢堡按鈕移到右上角 */
+#hamburger-btn {
+    position: fixed;
+    top: 15px;
+    right: 16px;
+    left: auto;
+    z-index: 20;
+    cursor: pointer;
+    font-size: 25px;
+    color: #33415f;
+    background-color: #00000000;
+}
+
+/* 側欄 */
+.sidebar {
+
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 240px;
+    height: 100vh;
+    
+    padding-top: 64px;
+    box-sizing: border-box;
+
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: 10;
+
+    background: rgba(213, 206, 198, 0.5);
+    backdrop-filter: blur(10px) saturate(120%);
+    border: solid 1px #ffffff;
+}
+
+/* 側欄展開 */
+.sidebar.open {
+    transform: translateX(0);
+}
+
+/* 側欄連結 */
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar a {
+    color: #33415f;
+    text-decoration: none;
+    padding: 10px 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.sidebar a:hover {
+    background: #ffffff60;
+    color: #33415f;
+}
+
+
+.content {
+    flex: 1;
+    min-width: 0;
+}
+
+
+
+/* 標題橫幅 */
+.heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    
+    background-image: url(img/les.png);
+    background-blend-mode: multiply;
+    padding: 20px 0px 20px 0px;
+    background-position: bottom;
+    background-size: cover;
+}
+
+.heading h1 {
+    margin: 0 40px;
+    font-size: clamp(5rem, 12vw, 10rem);
+}
+
+
+.heading p {
+    color: #ffffff;
+    letter-spacing: 1px;
+    text-shadow: #000000 0 0 10px;
+    margin: 20px 10%;
+    line-height: 1.8;
+}
+
+@media screen and (max-width: 768px) {
+    .heading p {
+        margin: 20px 5%;
+        overflow-wrap: anywhere;
+    }
+}
+
+.button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;    
+}
+
+
+.heading button {
+    margin-right: 20px;
+    border: none;
+    background-color: #ffffff00;
+    transition: 0.5s ease;   
+    cursor: pointer; 
+}
+
+.button p {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin: 5px;
+    line-height: 10px;
+    color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button.active {
+    background-color: #33415f;  
+}
+
+/*內容分頁*/
+
+/* 預設隱藏所有內容頁 */
+main > section {
+    display: none;
+}
+
+/* 只顯示目前的頁面 */
+main > section.active {
+    display: block;
+}
+
+/*時間軸*/
+.title {
+    display: grid;
+    grid-template-columns:1fr;
+    
+    align-items: center; 
+    justify-content: center; 
+    width: 100%;
+    gap: 10px;
+}
+.timeline {
+    height: auto;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.stepper-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.step-circle {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.step.active .step-circle {
+  background-color: #cd1c1c; /* 進行中或完成顏色 */
+}
+
+.step-label {
+  font-size: 14px;
+  color: #444444;  
+  font-family: "Zen Antique Soft", serif;
+}
+
+.step-line {
+  flex: 1;
+  height: 2px;
+  background-color: #252525;
+  margin: 0 5px;
+  margin-bottom: 25px; /* 對齊圓心高度 */
+}
+
+.step.active + .step-line {
+  background-color: #252525;
+}
+
+.text h1 {
+    padding: 0;
+    margin: 0 50px 0 0;
+}
+
+.text p {
+    margin-right:0 ;
+    margin-left:0 ;
+}
+
+.text, .event.active  {
+    display:flex;
+    
+    justify-content: center;
+}
+
+.event {
+    display: none;
+    padding: 0;
+    gap: 30px;
+    margin-bottom: 20px;
+    animation: fadeIn 0.3s ease-out;
+    width: 75vw;
+}
+
+.event h1 {
+    margin: 0;
+    color: #33415f;
+    font-family: "Dancing Script","Chiron Sung HK";
+    font-size: 50px;
+}
+
+.event b {
+    margin: 0;
+    color: #33415f;
+    font-family: "Chiron Sung HK";
+}
+
+.event-t  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30%;
+    
+}
+
+.event-t2  {
+    width: 100%; 
+}
+
+.event-t2-2  {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 70%;
+    gap: 20px;
+    flex-wrap: wrap; 
+}
+
+.step {
+    cursor: pointer;
+}
+
+/*自訂分隔線*/
+.line {
+    border-bottom: 1px solid #252525;
+    margin: 10px 0 10px 0;
+}
+
+/* 設定用語欄 */
+
+.project-all {
+    display:grid ;
+    grid-template-columns: repeat(5,minmax(0, 1fr));
+    gap: 0px;
+    align-items: flex-start;
+    cursor: pointer;
+}
+.project-all h1 {
+    font-family: "Chiron Sung HK", serif;
+}
+.project-all div {
+    border: 1px solid #353535;
+    margin-right: -1px;
+    display:flex ;
+    flex-direction: column;
+    align-content: flex-start;
+    align-items: center;
+    justify-content: center;
+    
+    padding: 20px 10px 20px 10px;
+    
+    background: color 0;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px) saturate(120%);
+    transition: 0.8s;
+
+}
+
+.project-all div:hover{
+    background-color: #00000058;
+    transform: translateY(-10px) !important;
+}
+
+.project-all b{
+    font-family:Arial, Helvetica, sans-serif;
+    margin-top:10px ;
+    font-size: 16px;
+    color: #cd1c1c;
+    padding: 1px 5px 1px 5px;
+    text-shadow: #252525 0 0 10px;
+}
+
+
+.project-all img{
+    border: none;
+    border-radius: 0;
+    filter: brightness(80%);
+}
+
+
+
+/* 燈箱設定 */
+dialog {
+  border: solid 1px #444444;
+  padding: 0;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  max-width: 90%;
+  width: 70%;
+  animation: fadeIn 0.3s ease-out;
+}
+/* 背景遮罩 (Backdrop) */
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(3px); /* 背景模糊效果 */
+}
+dialog img {
+    width: 100%;
+}
+
+
+/*設定燈箱*/
+.lightbox-content{
+    padding-bottom: 10px;
+    
+    background-color: #252525;
+    background-size: cover;
+    background-image: url(img/white_00051.jpg) ;
+    background-blend-mode: multiply;
+    background-position: center;
+    
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+}
+
+.lightbox-content p {
+    margin: 10px 0;
+}
+
+.lightbox-card p{
+    margin: 0px;
+}
+
+/*收合欄*/
+
+summary { 
+    border-bottom:solid 1px #c4c4c4 ;
+    padding-bottom:5px ;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    cursor: pointer; 
+}
+
+summary b{ 
+     font-size: 16px;
+     font-family: "Chiron Sung HK", serif;
+     letter-spacing: 2px;
+}
+
+
+summary::after {
+  content: "+";
+  font-size: 1.2rem;
+  transition: transform 0.2s ease;
+  color: #33415f;
+}
+
+details[open] summary::after {
+  content: "−";
+  color: #33415f;
+}
+
+.flip p::after {
+  content: "+";
+  font-size: 1.2rem;
+  transition: transform 0.2s ease;
+  color: #33415f;
+}
+
+.flip span{
+  margin: 0;
+}
+
+
+
+::details-content {
+  transition: height 0.5s ease, content-visibility 0.5s ease allow-discrete;
+  height: 0;
+  overflow: clip;
+}
+
+[open]::details-content {
+  height: auto;
+}
+
+details {
+    margin: 30px;
+    interpolate-size: allow-keywords;
+}
+details p{
+    color: #29292b;
+}
+
+/*燈箱按鈕*/
+.lightbox-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px;
+    border: rgba(0, 0, 0, 0); 
+    
+}
+
+.lightbox-nav button {
+    border: rgba(0, 0, 0, 0); 
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0);
+    transition: 0.5s ease;
+    color: #29292b;
+}
+
+.lightbox-nav button:hover {
+    background-color:  #c4c4c4(128, 128, 128, 0.3);
+}
+
+/*角色卡*/
+.cardall {
+    
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    cursor: pointer;
+    gap: 0px 0px;
+    margin:20px 20px 20px 0px;
+    width: 100%;
+    
+}
+
+.card-Yoland{
+    
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    
+    width: 100%;
+    box-sizing: border-box;
+    height: 400px; 
+    border: 1px solid #ffffff;
+    
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px) saturate(120%);
+    background-position: center;
+    background-size: cover;
+    transition: 0.5s ease;
+    
+}
+.card-t h4,.card-t i {
+    flex-direction: column;
+    color: #33415f; 
+}
+
+
+.card-Yoland:hover{
+    transform: translateY(-10px) !important;
+
+}
+
+
+.cardt h3,.card p{
+    margin:0px 5px 0px 0px;
+}
+
+.card:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 2px 2px 5px 1px rgba(67, 53, 53, 0.2);
+}
+
+.subpage {
+    display: none;
+}
+
+.subpage.active {
+    display: block;
+}
+
+
+/*角色燈箱*/
+.lightbox-content-character{
+    
+    
+    background-color: #dfdcd5;
+    background-size: cover;
+    background-image: url(img/divazus-fabric-store-hD2Fs7Aa504-unsplash.jpg);
+    background-blend-mode: lighten;
+    background-position: center;
+    
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+}
+
+.lightbox-content-character details b{
+    font-size: 16px;
+}
+.lightbox-content-character details p{
+    margin: 10px 0 10px 0;
+
+}
+
+.lightbox-content-character details {
+    margin: 10px 50px 20px 50px;
+    display:block;
+}
+
+.lightbox-nav h4{
+    
+    font-size: 30px;
+    font-family: "Chiron Sung HK", serif;
+    letter-spacing: 1px;
+}
+
+
+
+/* 進場動畫 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/*相簿*/
+.carousel,.carousel-2 {
+      position: relative;
+      max-width: 95%;
+      margin: 15px auto;
+      overflow: hidden;
+      
+}
+
+.carousel p,.carousel-2 p{
+        display: flex;
+      margin: 10px 5px ;
+      justify-content: center;
+}
+
+
+.carousel-track {
+      display: flex;
+      transition: transform 0.4s ease;
+      
+ }
+
+.carousel-slide,.carousel-slide-2 {
+      min-width: 100%;
+      height: auto;
+      
+ }
+
+.carousel-slide img,.carousel-slide-2 img{
+      display: block;
+      width: 100%;
+      height: calc(45vw);
+      object-fit: contain;
+
+}
+
+.carousel-btn {
+    display: block;
+      position: absolute;
+      top: 25vw;
+      transform: translateY(-50%);
+      background: rgba(0, 0, 0, 0.5);
+      color: #fff;
+      border: none;
+      padding: 10px 14px;
+      cursor: pointer;
+      font-size: 18px;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/*連結*/
+.link {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    flex-wrap: wrap;
+}
+
+.link div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    letter-spacing: 3px;
+}
+.link p{
+    margin: 0;
+}
+
+.link b{
+    font-family: "Chiron Sung HK", serif;
+}
+
+.link h2 {
+    margin-top: 10px;
+    font-size: clamp(3rem, 12vw, 4rem);
+}
+
+.heading link h2{
+    margin-top: 10px;
+    font-size: clamp(3rem, 12vw, 6.25rem);
+}
+
+.lightbox-content h2 {
+    margin-top: 10px;
+    font-size: clamp(3rem, 12vw, 6.25rem);
+}
+
+.lightbox-content-character h2 {
+    margin-top: 10px;
+    font-size: clamp(3rem, 12vw, 6.25rem);
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+  
+    padding: 1px 5px 1px 5px;
+    letter-spacing: 2px;
+}
+
+/* 滑鼠游標移上去時 */
+a:hover {
+    color: #252525;
+    text-decoration:none;
+    background-color: #cd1c1c;
+}
+
+a:active {
+    color: #252525;
+    text-decoration: none;
+    background-color: #cd1c1c;
+}
+
+.flip {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    cursor: pointer;
+    transition: 0.3s ease-in;
+}
+
+
+
+.flip b{
+    color: #252525;
+    margin: 0;
+    padding: 1px 5px 1px 5px;
+    background:#cd1c1c;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.panel {
+    display: none;
+    background:none;
+    padding: 10px 5px 10px 5px;
+    
+}
+
+.pan{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0;
+    justify-content: space-around;
+}
+
+.pan div{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.panel b {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.panel p {
+    padding:0px;
+    line-height: 28px;
+}
+
+.close-text {
+    display: none;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.open-text{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    
+}
+
+.arrow {
+  border: solid #c4c4c4;
+  border-width: 0 2px 2px 0;
+  display: inline-block;
+  padding: 3px;
+  margin-right: 10px;
+}
+.down {
+  transform: rotate(45deg);
+  -webkit-transform: rotate(45deg);
+}
+
+
+
+@media (max-width: 768px) {
+    .cardall,.card,.pan,.lock-card,.title,.heading  {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .project-all  {
+        grid-template-columns: 2fr;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .event.active {
+        flex-direction: column;
+    }
+
+    .event-t {
+        width: 100%;
+    }
+
+    .event-t2 {
+        width: 100%;
+    }
+
+    .event-t2-2 {
+        width: 100%;
+        flex-direction: column;
+    }
+
+}

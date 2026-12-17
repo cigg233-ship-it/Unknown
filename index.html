@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>unknown</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chiron+Sung+HK:ital,wght@0,200..900;1,200..900&family=Dancing+Script:wght@400..700&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="layout">
+
+  <!-- 側欄開關 -->
+  <button id="hamburger-btn"
+          aria-expanded="true"
+          aria-label="關閉選單">
+    ☰
+  </button>
+
+  <!-- 側欄 -->
+  <aside id="menu" class="sidebar">
+    <nav>
+      <a href="index.html">unknown</a>
+      <a href="https://cigg233-ship-it.github.io/DANDELION/">DANDELION</a>
+    </nav>
+  </aside>
+
+
+
+  <main  class="content">
+    <section id="DANDELION" class="DANDELION"> 
+      
+      <div class="heading">
+        <h1>Unknown</h1>
+        
+          <div class="button">
+            
+            <div>
+              <button class="tab-btn active" data-target="backstory">
+                <p>[ 背景設定 ]</p>
+              </button>
+
+              <button class="tab-btn " data-target="character">
+                <p>[ 角色記錄 ]</p>
+              </button>
+            </div>
+
+          </div> 
+
+      </div>
+      
+      <div class="subpage active" id="backstory">
+        <div>
+
+          <!--<div class="title">
+
+              <div class="timeline">
+              <div class="stepper-container">
+        
+              <div class="step active" data-target="event1937">
+                <div class="step-circle"></div>
+                <div class="step-label">1937</div>
+              </div>
+      
+              <div class="step-line"></div>
+
+              <div class="step active" data-target="event1943">
+                <div class="step-circle"></div>
+                <div class="step-label">1943</div>
+              </div>
+      
+              <div class="step-line"></div>
+
+              <div class="step active" data-target="event1950">
+                <div class="step-circle"></div>
+                <div class="step-label">1950</div>
+              </div>
+        
+              <div class="step-line"></div>
+
+              <div class="step active" data-target="event1955">
+                <div class="step-circle"></div>
+                <div class="step-label">1955</div>
+              </div>
+        
+              <div class="step-line"></div>
+
+              <div class="step active" data-target="event1965">
+                <div class="step-circle"></div>
+                <div class="step-label">1965</div>
+              </div>
+        
+              <div class="step-line"></div>
+
+              <div class="step active" data-target="event1980">
+                <div class="step-circle"></div>
+                <div class="step-label">1980</div>
+              </div>
+        
+              <div class="step-line"></div>
+
+              <div class="step active" data-target="event××××">
+                <div class="step-circle"></div>
+                <div class="step-label">????</div>
+              </div>
+            </div>
+          
+          </div>
+          </div>-->
+
+          <div class="text">
+            <div class="event active" id="">
+
+              <div class="event-t">
+                <h1>192X</h1><b>背景簡介</b>
+                <br>
+                
+              </div>
+
+              <div class="event-t2">
+                <p>背景風格參考西方1920年代左右，內含克蘇魯、超自然、巫術等元素。<br>
+                  故事中除了一般人和異常生物，也有對未知生物、現象進行回收和處理的組織，在復古年代的背景下，會通稱他們驅魔人。
+                  </p>
+                  
+              </div>
+
+            </div>  
+          </div>
+
+
+          <!--<div class="project-all">
+              
+            <div data-dialog="ddl">
+              <img src="img/Dandelion.png" width="80px">
+              <b>[ 蒲公英 ]</b>
+            </div>
+              
+            <div data-dialog="home">
+                <img src="img/Home.png" width="80px">
+                <b>[ 歸宿 ]</b>
+            </div>
+              
+            <div data-dialog="survivors">
+                <img src="img/Survivors.png" width="80px">
+                <b>[ 重生人 ]</b>
+            </div>
+              
+            <div data-dialog="church">
+                <img src="img/Church.png" width="80px">
+                <b>[ 教堂 ]</b>
+            </div>
+              
+            <div data-dialog="mutant">
+                <img src="img/Mutant.png" width="80px">
+                <b>[ 變異體 ]</b>
+            </div>
+              
+          </div>
+          
+          
+        </div>
+
+
+        <dialog data-group="backstory" id="ddl" style="width: 700px;">
+            <div class="lightbox-content">
+
+              <div class="link">
+                <div>
+                  <h2>Dandelion</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">蒲公英</h4>
+                </div>
+                <p>尤蘭達改造的變異植物</p>
+              </div>
+              
+              <details>
+              <summary><b>01.種子</b>
+              </summary>
+              <p>透過血液傳播寄生，將宿主生命供給白樹生長。</p>
+              <p>寄生期間會取代宿主受損的器官，產生身心良好的錯覺。</p>
+              <p>能保存宿主的記憶，將其連結給尤蘭達。</p>
+              <p>當白樹開花時，種子會使宿主的肉體死亡，將意識傳到歸宿中。</p>
+              </details>
+
+              <details>
+              <summary><b>02.尤蘭達</b>
+              </summary>
+              <p>異種的人性個體。</p>
+              <p>透過種子連結取得宿主們的記憶仿造人類適居的環境。</p>
+              <p>建造歸宿的材料取自尤蘭達的身心。</p>
+              <p>當歸宿被完成、白樹開花後，她的意識和肉體會完全消失。</p>
+              </details>
+
+              <details>
+              <summary><b>03.白樹（海拉）</b>
+              </summary>
+              <p>異種的生存本能，扎根於小鎮病院中。</p>
+              <p>當白樹得到足夠的營養開花，花卉會帶著海拉的細胞飄離地球。</p>
+              </details>
+
+              <details>
+              <summary><b>04.歸宿</b>
+              </summary>
+              <p>尤蘭達根據宿主記憶建構出的世界。</p>
+              
+              </details>
+
+            
+            <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>  
+            </div>
+        </dialog>
+
+        <dialog data-group="backstory" id="home" style="width: 700px;">
+            <div class="lightbox-content">
+
+              <div class="link">
+                <div>
+                  <h2>Home</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">歸宿</h4>
+                </div>
+                <p>依宿主記憶所重建的空間</p>
+              </div>
+              
+              <details>
+              <summary><b>01.結構</b>
+              </summary>
+              <p>中心結構以1937年的小鎮環境為主，距離越遠地形越險峻、變化莫測。</p>
+              <p>離中心</p>
+              </details>
+
+              <details>
+              <summary><b>02.繭</b>
+              </summary>
+              <p>尤蘭達在歸宿中為宿主們所建造的孵育艙。</p>
+              <p>通常出現在適居地或安全區域內。</p>
+              <p>宿主重生前會被繭所保護，繭殼自帶驅散變異體的氣味。</p>
+              </details>
+
+            
+            <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>  
+            </div>
+        </dialog>
+
+        <dialog data-group="backstory" id="survivors" style="width: 700px;">
+            <div class="lightbox-content">
+
+              <div class="link">
+                <div>
+                  <h2>Survivors</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">重生人</h4>
+                </div>
+                <p>在歸宿中重生的宿主們</p>
+              </div>
+              
+              <details>
+              <summary><b>01.繭</b>
+              </summary>
+              <p>宿主破繭重生後即是年輕且健康的狀態，並被稱為重生人。</p>
+              <p>誕生順序從被寄生時間來推算，較早被寄生的宿主們會先破繭。</p>
+              <p>留下的繭殼有保護和減緩變異的特性，可做為醫療使用，或讓長期工作的重生人休眠。</p>
+              </details>
+
+              <details>
+              <summary><b>02.精神</b>
+              </summary>
+              <p>精神和肉體的差距易導致精神不穩，令肉軀產生異變。</p>
+              <p>為避免成為變異體，重生人需維持理智和記憶。</p>
+              
+              </details>
+              
+            <details>
+              <summary><b>03.肉體</b>
+              </summary>
+              <p>多數病痛、傷勢能痊癒。不進食也能存活。</p>
+              <p>重生後外觀為宿主年輕成年的模樣，如果宿主生前是幼童，會成長到成人才停止。</p>
+              <p>部分宿主經過重生後，身體有特殊的改變，例如感官變得更敏銳。</p>
+              <p>當重生人的頭部被嚴重破壞、或被吞噬，肉體會變成無法自行修復的空殼。</p>
+              </details>
+
+            <details>
+              <summary><b>04.共生（融合）</b>
+              </summary>
+              <p>當重生人的頭部被其他個體吞噬，進食的那方會擁有被吃者的記憶。</p>
+              <p>被吃掉的個體不會馬上死去，而是與對方在精神層面上一起活著，直到被同化。</p>
+              <p>重生人若進行多次融合，也容易產生異變和記憶錯亂。</p>
+              </details>
+
+            
+            <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>  
+            </div>
+        </dialog>
+
+        <dialog data-group="backstory" id="church" style="width: 700px;">
+            <div class="lightbox-content">
+
+              <div class="link">
+                <div>
+                  <h2>Church</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">教堂</h4>
+                </div>
+                <p>重生人的避難所之一</p>
+              </div>
+              
+              <details>
+              <summary><b>01.日常</b>
+              </summary>
+              <p>一般工作大致分為文書、外勤、醫藥三類。其他類型包含日常掃除、武器管理等。</p>
+              <p>除固定的輔導和工作以外，其他時間可自由安排。</p>
+              <p>大部分重生人為了避免精神疲勞，依舊有晚上休息的習慣。</p>
+              </details>
+
+              <details>
+              <summary><b>02.分工</b>
+              </summary>
+              <p>有意願外出的重生人必須接受求生訓練和對應變異體的教程。</p>
+              <p>外勤工作主要為搜索落單的重生人及蒐集物資，並在出發前後進行紀錄和諮詢，並將資料交給文書人員處理。</p>
+              
+              </details>
+            
+            
+            <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>  
+            </div>
+        </dialog>
+
+        <dialog data-group="backstory" id="mutant" style="width: 700px;">
+            <div class="lightbox-content">
+
+              <div class="link">
+                <div>
+                  <h2>Mutant</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">變異體</h4>
+                </div>
+                <p>由重生人轉變成的形體</p>
+              </div>
+              
+              <details>
+              <summary><b>01.特徵</b>
+              </summary>
+              <p>膚色皆為白色，通常是扭曲的人體形態，或是完全喪失人類特徵。</p>
+              <p>不具語言，但聲音與叫聲各異。</p>
+              <p>並非所有變異體都有攻擊性，大多時候他們只是在歸宿中四處遊蕩。</p>
+              <p>具有攻擊性的變異體會有獨特的補獵方式，例如模仿求救聲吸引他人、發展出毒性或觸肢、及群聚行為。</p>
+              <p>較小型的變異體會趨向用寄生的方式去控制其他個體。</p>
+              </details>
+
+              <details>
+              <summary><b>02.生成</b>
+              </summary>
+              <p>變異體是由重生人們轉變而來。雖然並非所有變異體都有攻擊性，但為了安全，重生人不會輕易靠近變異體。</p>
+              <p>部分變異體來自嬰孩，由於記憶和各種認知不成熟，作為幼嬰的宿主重生後很容易變異，但都屬溫和的類型。</p>
+              
+              </details>
+            
+            
+            <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>  
+            </div>
+        </dialog>-->
+
+          
+      </div>    
+      </div> 
+ 
+        
+      <div class="subpage" id="character">
+        
+        <div class="cardall">
+            
+            <div class="card-Yoland" onclick="document.getElementById('Revy').showModal()">
+              
+              <div class="card-t">
+                <h4 style="font-family: Chiron Sung HK, serif; font-size: 15px;">[ 莉薇 ]</h4>
+                <i style="font-family: Dancing Script, cursive; font-size: 50px;">Revy</i>
+              </div>
+            
+            </div>
+
+            <div class="card-Yoland" onclick="document.getElementById('Agatha').showModal()">
+              
+              <div class="card-t">
+                <h4 style="font-family: Chiron Sung HK, serif; font-size: 15px;">[ 阿嘉莎 ]</h4>
+                <i style="font-family: Dancing Script, cursive; font-size: 50px;">Agatha</i>
+              </div>
+            
+            </div>
+            
+            <div class="card-Yoland" onclick="document.getElementById('Owen').showModal()">
+              
+              <div class="card-t">
+                <h4 style="font-family: Chiron Sung HK, serif; font-size: 15px;">[ 歐文 ]</h4>
+                <i style="font-family: Dancing Script, cursive; font-size: 50px;">Owen</i>
+              </div>
+            
+            </div>
+
+            <div class="card-Yoland" onclick="document.getElementById('Randy').showModal()">
+              
+              <div class="card-t">
+                <h4 style="font-family: Chiron Sung HK, serif; font-size: 15px;">[ 蘭迪 ]</h4>
+                <i style="font-family: Dancing Script, cursive; font-size: 50px;">Randy</i>
+              </div>
+            
+            </div>
+
+            <div class="card-Yoland" onclick="document.getElementById('Luke').showModal()">
+              
+              <div class="card-t">
+                <h4 style="font-family: Chiron Sung HK, serif; font-size: 15px;">[ 路克 ]</h4>
+                <i style="font-family: Dancing Script, cursive; font-size: 50px;">Luke</i>
+              </div>
+            
+            </div>
+            
+        </div>
+
+        <dialog data-group="character" id="Revy" style="width: 800px;">
+            <div class="lightbox-content-character">
+             
+              <div class="link">
+                <div>
+                  <h2>Revy</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #29292b;">莉薇</h4>
+                  
+                </div>
+                
+                <p>蘭迪的妹妹 / 歐文的妻子 / 阿嘉莎的恩人</p>
+              </div>
+                
+              <div class="carousel">
+                  <!--<div class="carousel-track">
+                
+                    <div class="carousel-slide">
+                    <img src="img/cp-1/8.png"  />
+                    <p>贈圖｜凜殤</p>
+                    </div>
+
+                    <div class="carousel-slide">
+                    <img src="img/cp-1/8.png"  />
+                    <p>贈圖｜凜殤</p>
+                    </div>
+
+                   </div>-->
+                
+                <button class="carousel-btn prev" id="prevBtn" aria-label="上一張">&#10094;</button>
+                <button class="carousel-btn next" id="nextBtn" aria-label="下一張">&#10095;</button>
+              </div>
+               
+
+                  <details>
+                    <summary><b>外觀</b>
+                    </summary>
+                    <p>女性 / 25歲 / 162cm <br>
+                    黑短髮，紫眼。</p>
+                  </details>
+
+                  <details>
+                  <summary><b>經歷</b>
+                  </summary>
+                  <p>年幼時家中發生意外，與哥哥分離，被遠親領養，並與遠親一起經營咖啡廳，之後與歐文相識和結婚。<br>
+                    在丈夫與異生物交易，並打算把莉薇獻祭時，她將歐文反殺。為了復活救自己而死的阿嘉莎，莉薇與異生物建立新的契約，並承接歐文的事業和家產。</p>
+
+                  </details>
+
+                  <details>
+                  <summary><b>對他人的看法</b>
+                  </summary>
+                    <p>歐文：無感但不討厭<br>
+                    阿嘉莎：喜歡</p>
+
+                  </details>
+                 
+              
+
+              <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>
+               
+            </div>
+            
+        </dialog>
+
+        <dialog data-group="character" id="Agatha" style="width: 800px;">
+            <div class="lightbox-content-character">
+             
+              <div class="link">
+                <div>
+                  <h2>Agatha</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #29292b;">阿嘉莎</h4>
+                  
+                </div>
+                
+                <p>莉薇的仕女</p>
+              </div>
+                
+              <div class="carousel">
+                  <!--<div class="carousel-track">
+                
+                    <div class="carousel-slide">
+                    <img src="img/cp-1/8.png"  />
+                    <p>贈圖｜凜殤</p>
+                    </div>
+
+                    <div class="carousel-slide">
+                    <img src="img/cp-1/8.png"  />
+                    <p>贈圖｜凜殤</p>
+                    </div>
+
+                   </div>-->
+                
+                <button class="carousel-btn prev" id="prevBtn" aria-label="上一張">&#10094;</button>
+                <button class="carousel-btn next" id="nextBtn" aria-label="下一張">&#10095;</button>
+              </div>
+               
+
+                  <details>
+                    <summary><b>外觀</b>
+                    </summary>
+                    <p>女性 / 23歲 / 160cm <br>
+                    金髮，藍眼。</p>
+                  </details>
+
+                  <details>
+                  <summary><b>經歷</b>
+                  </summary>
+                  <p>被莉薇撿來的女孩，有點笨手笨腳，但被莉薇留在身邊做仕女。<br>
+                    在保護莉薇的過程中，被歐文開槍射殺，之後又被復活，但隨著時間過去，阿嘉莎逐漸變成只聽命令行事的空殼。</p>
+
+                  </details>
+
+                  <details>
+                  <summary><b>對他人的看法</b>
+                  </summary>
+                    <p>莉薇：喜歡<br>
+                    歐文：無感</p>
+
+                  </details>
+                 
+              
+
+              <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>
+               
+            </div>
+            
+        </dialog>
+
+        <dialog data-group="character" id="Owen" style="width: 800px;">
+            <div class="lightbox-content-character">
+             
+              <div class="link">
+                <div>
+                  <h2>Owen</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #29292b;">歐文</h4>
+                  
+                </div>
+                
+                <p>莉薇的丈夫</p>
+              </div>
+                
+              <div class="carousel">
+                  <!--<div class="carousel-track">
+                
+                    <div class="carousel-slide">
+                    <img src="img/cp-1/8.png"  />
+                    <p>贈圖｜凜殤</p>
+                    </div>
+
+                    <div class="carousel-slide">
+                    <img src="img/cp-1/8.png"  />
+                    <p>贈圖｜凜殤</p>
+                    </div>
+
+                   </div>-->
+                
+                <button class="carousel-btn prev" id="prevBtn" aria-label="上一張">&#10094;</button>
+                <button class="carousel-btn next" id="nextBtn" aria-label="下一張">&#10095;</button>
+              </div>
+               
+
+                  <details>
+                    <summary><b>外觀</b>
+                    </summary>
+                    <p>男性 / 28歲 / 175cm <br>
+                    淡金髮，棕眼。</p>
+                  </details>
+
+                  <details>
+                  <summary><b>經歷</b>
+                  </summary>
+                  <p>出身於富裕階級，家業為酒商。<br>
+                    直到父親病逝前才得知家族背後供奉著某個未知生物，才能達到並維持著現在的富裕，於是繼續著手獻祭，最後被莉薇殺死。</p>
+
+                  </details>
+
+                  <details>
+                  <summary><b>對他人的看法</b>
+                  </summary>
+                    <p>莉薇：喜歡<br>
+                    阿嘉莎：無感</p>
+
+                  </details>
+                 
+              
+
+              <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>
+               
+            </div>
+            
+        </dialog>
+
+        <dialog data-group="character" id="Randy" style="width: 800px;">
+            <div class="lightbox-content-character">
+             
+              <div class="link">
+                <div>
+                  <h2>Randy</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #29292b;">蘭迪</h4>
+                  
+                </div>
+                
+                <p>莉薇的哥哥</p>
+              </div>
+                
+              <div class="carousel">
+                  <!--<div class="carousel-track">
+                
+                    <div class="carousel-slide">
+                    <img src="img/cp-1/8.png"  />
+                    <p>贈圖｜凜殤</p>
+                    </div>
+
+                    <div class="carousel-slide">
+                    <img src="img/cp-1/8.png"  />
+                    <p>贈圖｜凜殤</p>
+                    </div>
+
+                   </div>-->
+                
+                <button class="carousel-btn prev" id="prevBtn" aria-label="上一張">&#10094;</button>
+                <button class="carousel-btn next" id="nextBtn" aria-label="下一張">&#10095;</button>
+              </div>
+               
+
+                  <details>
+                    <summary><b>外觀</b>
+                    </summary>
+                    <p>男性 / 28歲 / 178cm <br>
+                    黑髮，淡色紫眼。</p>
+                  </details>
+
+                  <details>
+                  <summary><b>經歷</b>
+                  </summary>
+                  <p>幼時因為父親背地裡施術導致雙眼弱視，他發現後，因為想維持家庭和睦沒有拆穿，可最後為了阻止父親對莉薇下咒，蘭迪還是誤殺了他。<br>
+                    這起意外讓兄妹關係決裂，也引起組織注意並調查，發現蘭迪雙眼雖然弱視卻能看到異象、一般人看不到的存在。<br>
+                  之後蘭迪從監獄轉移到組織裡，並在組織底下工作。</p>
+
+                  </details>
+
+                  <details>
+                  <summary><b>對他人的看法</b>
+                  </summary>
+                    <p>莉薇：感覺複雜<br>
+                    路克：助手</p>
+
+                  </details>
+                 
+              
+
+              <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>
+               
+            </div>
+            
+        </dialog>
+
+        <dialog data-group="character" id="Luke" style="width: 800px;">
+            <div class="lightbox-content-character">
+             
+              <div class="link">
+                <div>
+                  <h2>Luke</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #29292b;">路克</h4>
+                  
+                </div>
+                
+                <p>蘭迪的助手</p>
+              </div>
+                
+              <div class="carousel">
+                  <!--<div class="carousel-track">
+                
+                    <div class="carousel-slide">
+                    <img src="img/cp-1/8.png"  />
+                    <p>贈圖｜凜殤</p>
+                    </div>
+
+                    <div class="carousel-slide">
+                    <img src="img/cp-1/8.png"  />
+                    <p>贈圖｜凜殤</p>
+                    </div>
+
+                   </div>-->
+                
+                <button class="carousel-btn prev" id="prevBtn" aria-label="上一張">&#10094;</button>
+                <button class="carousel-btn next" id="nextBtn" aria-label="下一張">&#10095;</button>
+              </div>
+               
+
+                  <details>
+                    <summary><b>外觀</b>
+                    </summary>
+                    <p>男性 / 17歲 / 164cm <br>
+                    紅髮，藍眼。</p>
+                  </details>
+
+                  <details>
+                  <summary><b>經歷</b>
+                  </summary>
+                  <p>路克在一所偏僻的孤兒院中生活，但孤兒院實際是把孩童作為祭品賣給施術者的設施，並定期對孩子洗腦和藥物控制。<br>
+                    即使院中禁止談論外面或有逃出意圖，路克的友人們依舊嚮往並私下談及外面的事情。直到他們被舉報並受到懲罰。<br>
+                  <br>路克的朋友不願屈服於院方而被處理，路克則為了活命接受了更嚴密的控制。到了他即將成為祭品的那天，蘭迪阻止了儀式，但路克並沒有因此感到喜悅。<br>
+                最後組織回收了孤兒院，讓蘭迪收留路克。</p>
+
+                  </details>
+
+                  <details>
+                  <summary><b>對他人的看法</b>
+                  </summary>
+                    <p>蘭迪：頹廢大叔</p>
+
+                  </details>
+                 
+              
+
+              <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>
+               
+            </div>
+            
+        </dialog>
+          
+        <br>
+        <div class="link">
+          <!--<div>
+            <h2>Group</h2>
+            <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">組合</h4>
+          </div>-->
+          <div>
+            <b>莊園組</b><p>Revy / Agatha / Owen</p>
+            <b>驅魔組</b><p>Randy / Luke</p>
+          </div>
+        </div>
+      
+      </div>
+
+
+    </section>
+
+    
+  </main>
+</div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="main.js"></script>
+
+
+</body>
+
+</html>
